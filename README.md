@@ -24,8 +24,6 @@ python main.py --init
 streamlit run app.py
 ```
 
-Open http://localhost:8501
-
 ## 📋 Commands
 
 ```bash
@@ -35,17 +33,8 @@ python main.py --scheduler  # Auto-updates
 python main.py --status     # Check status
 ```
 
-## ⚙️ Configuration
-
-Add your NVIDIA API key in `.env` for AI features:
-```
-NVIDIA_API_KEY=your_key_here
-```
 
 ## ⚠️ Disclaimer
 
 For **informational purposes only**. Not financial advice. Always do your own research.
 
-## 📄 License
-
-MIT License
