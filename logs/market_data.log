@@ -1,0 +1,68 @@
+2026-02-03 21:36:30 | INFO     | market_data:__init__:35 - MarketDataFetcher initialized with 5 stocks
+2026-02-03 21:36:30 | INFO     | __main__:initialize_system:61 - Fetching data for TCS.NS...
+2026-02-03 21:36:30 | INFO     | market_data:fetch_stock_history:55 - Fetching 6mo history for TCS.NS
+2026-02-03 21:36:35 | INFO     | market_data:fetch_stock_history:68 - Fetched 125 records for TCS.NS
+2026-02-03 21:36:35 | INFO     | market_data:fetch_and_store_history:139 - Stored 125 price records for TCS.NS
+2026-02-03 21:36:35 | INFO     | __main__:initialize_system:61 - Fetching data for RELIANCE.NS...
+2026-02-03 21:36:35 | INFO     | market_data:fetch_stock_history:55 - Fetching 6mo history for RELIANCE.NS
+2026-02-03 21:36:35 | INFO     | market_data:fetch_stock_history:68 - Fetched 125 records for RELIANCE.NS
+2026-02-03 21:36:35 | INFO     | market_data:fetch_and_store_history:139 - Stored 125 price records for RELIANCE.NS
+2026-02-03 21:36:35 | INFO     | __main__:initialize_system:61 - Fetching data for INFY.NS...
+2026-02-03 21:36:35 | INFO     | market_data:fetch_stock_history:55 - Fetching 6mo history for INFY.NS
+2026-02-03 21:36:35 | INFO     | market_data:fetch_stock_history:68 - Fetched 125 records for INFY.NS
+2026-02-03 21:36:36 | INFO     | market_data:fetch_and_store_history:139 - Stored 125 price records for INFY.NS
+2026-02-03 21:36:36 | INFO     | __main__:initialize_system:61 - Fetching data for HDFCBANK.NS...
+2026-02-03 21:36:36 | INFO     | market_data:fetch_stock_history:55 - Fetching 6mo history for HDFCBANK.NS
+2026-02-03 21:36:36 | INFO     | market_data:fetch_stock_history:68 - Fetched 125 records for HDFCBANK.NS
+2026-02-03 21:36:36 | INFO     | market_data:fetch_and_store_history:139 - Stored 125 price records for HDFCBANK.NS
+2026-02-03 21:36:36 | INFO     | __main__:initialize_system:61 - Fetching data for WIPRO.NS...
+2026-02-03 21:36:36 | INFO     | market_data:fetch_stock_history:55 - Fetching 6mo history for WIPRO.NS
+2026-02-03 21:36:36 | INFO     | market_data:fetch_stock_history:68 - Fetched 125 records for WIPRO.NS
+2026-02-03 21:36:36 | INFO     | market_data:fetch_and_store_history:139 - Stored 125 price records for WIPRO.NS
+2026-02-03 21:36:36 | INFO     | __main__:initialize_system:65 - Fetching initial news...
+2026-02-03 21:56:26 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-03 21:56:32 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 09:59:12 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 09:59:21 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:03:35 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:03:35 | INFO     | __main__:initialize_system:66 - Fetching data for TCS.NS...
+2026-02-04 10:03:35 | INFO     | market_data:fetch_stock_history:63 - Fetching 6mo history for TCS.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:76 - Fetched 126 records for TCS.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_and_store_history:147 - Stored 126 price records for TCS.NS
+2026-02-04 10:03:37 | INFO     | __main__:initialize_system:66 - Fetching data for RELIANCE.NS...
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:63 - Fetching 6mo history for RELIANCE.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:76 - Fetched 126 records for RELIANCE.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_and_store_history:147 - Stored 126 price records for RELIANCE.NS
+2026-02-04 10:03:37 | INFO     | __main__:initialize_system:66 - Fetching data for INFY.NS...
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:63 - Fetching 6mo history for INFY.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:76 - Fetched 126 records for INFY.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_and_store_history:147 - Stored 126 price records for INFY.NS
+2026-02-04 10:03:37 | INFO     | __main__:initialize_system:66 - Fetching data for HDFCBANK.NS...
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:63 - Fetching 6mo history for HDFCBANK.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:76 - Fetched 126 records for HDFCBANK.NS
+2026-02-04 10:03:37 | INFO     | market_data:fetch_and_store_history:147 - Stored 126 price records for HDFCBANK.NS
+2026-02-04 10:03:37 | INFO     | __main__:initialize_system:66 - Fetching data for WIPRO.NS...
+2026-02-04 10:03:37 | INFO     | market_data:fetch_stock_history:63 - Fetching 6mo history for WIPRO.NS
+2026-02-04 10:03:38 | INFO     | market_data:fetch_stock_history:76 - Fetched 126 records for WIPRO.NS
+2026-02-04 10:03:38 | INFO     | market_data:fetch_and_store_history:147 - Stored 126 price records for WIPRO.NS
+2026-02-04 10:03:38 | INFO     | __main__:initialize_system:70 - Fetching initial news...
+2026-02-04 10:04:36 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:05:10 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:08:45 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:08:54 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:10:57 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:11:04 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 5 stocks
+2026-02-04 10:59:21 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 10:59:29 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:06:11 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:06:18 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:45:59 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:46:05 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:47:55 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 11:48:01 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 12:10:37 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 12:10:43 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 12:13:31 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 12:13:37 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 13:05:39 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks
+2026-02-04 13:05:46 | INFO     | market_data:__init__:43 - MarketDataFetcher initialized with 51 stocks

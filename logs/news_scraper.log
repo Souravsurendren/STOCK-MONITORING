@@ -1,0 +1,56 @@
+2026-02-03 21:36:36 | INFO     | news_scraper:__init__:58 - NewsScraper initialized with 5 RSS feeds
+2026-02-03 21:36:36 | INFO     | news_scraper:fetch_rss_feed:91 - Fetching RSS feed: economic_times_markets
+2026-02-03 21:36:37 | INFO     | news_scraper:fetch_rss_feed:103 - Fetched 50 articles from economic_times_markets
+2026-02-03 21:36:38 | INFO     | news_scraper:fetch_rss_feed:91 - Fetching RSS feed: economic_times_stocks
+2026-02-03 21:36:38 | INFO     | news_scraper:fetch_rss_feed:103 - Fetched 50 articles from economic_times_stocks
+2026-02-03 21:36:39 | INFO     | news_scraper:fetch_rss_feed:91 - Fetching RSS feed: moneycontrol
+2026-02-03 21:36:40 | INFO     | news_scraper:fetch_rss_feed:103 - Fetched 4 articles from moneycontrol
+2026-02-03 21:36:41 | INFO     | news_scraper:fetch_rss_feed:91 - Fetching RSS feed: business_standard
+2026-02-03 21:36:42 | WARNING  | news_scraper:fetch_rss_feed:96 - Feed parsing warning for business_standard: <unknown>:10:2: mismatched tag
+2026-02-03 21:36:42 | INFO     | news_scraper:fetch_rss_feed:103 - Fetched 0 articles from business_standard
+2026-02-03 21:36:43 | INFO     | news_scraper:fetch_rss_feed:91 - Fetching RSS feed: livemint_markets
+2026-02-03 21:36:43 | INFO     | news_scraper:fetch_rss_feed:103 - Fetched 35 articles from livemint_markets
+2026-02-03 21:36:44 | INFO     | news_scraper:fetch_all_feeds:293 - Total articles fetched: 139
+2026-02-03 21:36:45 | INFO     | news_scraper:fetch_and_store_news:315 - Stored 107 new articles, 32 duplicates skipped
+2026-02-03 21:36:45 | INFO     | __main__:initialize_system:69 - Fetched 107 news articles
+2026-02-03 21:36:45 | INFO     | __main__:initialize_system:72 - Analyzing sentiment...
+2026-02-03 21:56:26 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-03 21:56:32 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 09:59:12 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 09:59:21 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:03:38 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:03:38 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_markets
+2026-02-04 10:03:38 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_markets
+2026-02-04 10:03:39 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_stocks
+2026-02-04 10:03:40 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_stocks
+2026-02-04 10:03:41 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: moneycontrol
+2026-02-04 10:03:42 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 4 articles from moneycontrol
+2026-02-04 10:03:43 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: business_standard
+2026-02-04 10:03:43 | WARNING  | news_scraper:fetch_rss_feed:112 - Feed parsing warning for business_standard: <unknown>:10:2: mismatched tag
+2026-02-04 10:03:43 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 0 articles from business_standard
+2026-02-04 10:03:44 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: livemint_markets
+2026-02-04 10:03:44 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 35 articles from livemint_markets
+2026-02-04 10:03:45 | INFO     | news_scraper:fetch_all_feeds:309 - Total articles fetched: 139
+2026-02-04 10:03:46 | INFO     | news_scraper:fetch_and_store_news:331 - Stored 79 new articles, 60 duplicates skipped
+2026-02-04 10:03:46 | INFO     | __main__:initialize_system:74 - Fetched 79 news articles
+2026-02-04 10:03:46 | INFO     | __main__:initialize_system:77 - Analyzing sentiment...
+2026-02-04 10:04:36 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:05:10 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:08:45 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:08:54 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:10:57 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:11:04 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:59:21 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 10:59:29 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:06:11 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:06:18 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:45:59 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:46:05 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:47:55 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 11:48:01 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 12:10:37 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 12:10:43 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 12:13:31 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 12:13:37 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 13:05:39 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds
+2026-02-04 13:05:46 | INFO     | news_scraper:__init__:74 - NewsScraper initialized with 5 RSS feeds

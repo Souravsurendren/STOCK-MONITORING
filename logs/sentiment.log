@@ -1,0 +1,487 @@
+2026-02-03 21:36:51 | INFO     | sentiment:__init__:150 - FinancialSentimentAnalyzer initialized
+2026-02-03 21:36:51 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 107 articles
+2026-02-03 21:36:51 | INFO     | __main__:initialize_system:79 - Building embeddings index...
+2026-02-03 21:56:26 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-03 21:56:26 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-03 21:56:26 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-03 21:56:32 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-03 21:56:32 | INFO     | rag:load:395 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-03 21:56:32 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-03 21:56:32 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-03 21:56:32 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-03 21:56:32 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-03 21:56:37 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-03 21:56:37 | INFO     | rag:load:395 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-03 21:56:37 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-03 21:56:37 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-03 21:56:39 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-03 21:56:39 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-03 21:56:39 | INFO     | insights:generate_insights:415 - Generated 1 insights for TCS.NS
+2026-02-03 21:56:39 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-04 09:59:12 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 09:59:12 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 09:59:12 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 09:59:21 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 09:59:21 | INFO     | rag:load:395 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 09:59:21 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 09:59:21 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 09:59:21 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 09:59:21 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 09:59:28 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 09:59:28 | INFO     | rag:load:395 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 09:59:28 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 09:59:28 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 09:59:31 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-04 09:59:31 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-04 09:59:31 | INFO     | insights:generate_insights:415 - Generated 1 insights for TCS.NS
+2026-02-04 09:59:31 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 2 articles
+2026-02-04 10:03:49 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:03:50 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 186 articles
+2026-02-04 10:03:50 | INFO     | __main__:initialize_system:84 - Building embeddings index...
+2026-02-04 10:04:01 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:04:01 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:04:08 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:04:08 | INFO     | rag:load:395 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:04:08 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:04:08 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 110
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 111
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 112
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 113
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 114
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 115
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 116
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 117
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 118
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 119
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 120
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 121
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 122
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 123
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:09 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 124
+2026-02-04 10:04:09 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 125
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 126
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 127
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 128
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 129
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 130
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 131
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 132
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 133
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 134
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 135
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 136
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 137
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 138
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 139
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 140
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 141
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 142
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 143
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 144
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 145
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 146
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 147
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 148
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 149
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 150
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 151
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:10 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 152
+2026-02-04 10:04:10 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 153
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 154
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 155
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 156
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 157
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 158
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 159
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 160
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 161
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 162
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 163
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 164
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 165
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 166
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 167
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 168
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 169
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 170
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:11 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 171
+2026-02-04 10:04:11 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 172
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 173
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 174
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 175
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 176
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 177
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 178
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 179
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 180
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 181
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 182
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 183
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 184
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 185
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 186
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 187
+2026-02-04 10:04:12 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:04:12 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 188
+2026-02-04 10:04:12 | INFO     | rag:save:385 - Saved FAISS index (188 vectors) to C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:04:12 | INFO     | rag:process_articles:498 - Processed 79 articles, indexed 79 chunks
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:88 - Indexed 79 chunks
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:90 - ============================================================
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:91 - System initialization complete!
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:92 - ============================================================
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:93 - 
+Next steps:
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:94 -   1. Run the dashboard: streamlit run app.py
+2026-02-04 10:04:12 | INFO     | __main__:initialize_system:95 -   2. Start scheduler: python main.py --scheduler
+2026-02-04 10:04:36 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:04:36 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:04:36 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:04:43 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:04:43 | INFO     | rag:load:395 - Loaded FAISS index (188 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:04:43 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:04:43 | INFO     | scheduler:__init__:49 - TaskScheduler initialized
+2026-02-04 10:04:43 | INFO     | scheduler:run_full_update:172 - ==================================================
+2026-02-04 10:04:43 | INFO     | scheduler:run_full_update:173 - Starting full update cycle...
+2026-02-04 10:04:43 | INFO     | scheduler:run_full_update:174 - ==================================================
+2026-02-04 10:04:43 | INFO     | scheduler:update_market_data:58 - Starting market data update...
+2026-02-04 10:04:43 | INFO     | market_data:update_stock_data:169 - Data for TCS.NS is already up to date
+2026-02-04 10:04:43 | INFO     | market_data:update_stock_data:169 - Data for RELIANCE.NS is already up to date
+2026-02-04 10:04:43 | INFO     | market_data:update_stock_data:169 - Data for INFY.NS is already up to date
+2026-02-04 10:04:43 | INFO     | market_data:update_stock_data:169 - Data for HDFCBANK.NS is already up to date
+2026-02-04 10:04:43 | INFO     | market_data:update_stock_data:169 - Data for WIPRO.NS is already up to date
+2026-02-04 10:04:43 | INFO     | scheduler:update_market_data:64 - Market data update complete. Total rows: 0
+2026-02-04 10:04:43 | INFO     | scheduler:fetch_news:80 - Starting news fetch...
+2026-02-04 10:04:43 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_markets
+2026-02-04 10:04:44 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_markets
+2026-02-04 10:04:45 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_stocks
+2026-02-04 10:04:46 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_stocks
+2026-02-04 10:04:47 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: moneycontrol
+2026-02-04 10:04:47 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 4 articles from moneycontrol
+2026-02-04 10:04:48 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: business_standard
+2026-02-04 10:04:49 | WARNING  | news_scraper:fetch_rss_feed:112 - Feed parsing warning for business_standard: <unknown>:10:2: mismatched tag
+2026-02-04 10:04:49 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 0 articles from business_standard
+2026-02-04 10:04:50 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: livemint_markets
+2026-02-04 10:04:50 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 35 articles from livemint_markets
+2026-02-04 10:04:51 | INFO     | news_scraper:fetch_all_feeds:309 - Total articles fetched: 139
+2026-02-04 10:04:52 | INFO     | news_scraper:fetch_and_store_news:331 - Stored 0 new articles, 139 duplicates skipped
+2026-02-04 10:04:52 | INFO     | scheduler:fetch_news:85 - News fetch complete. New: 0, Duplicates: 139
+2026-02-04 10:04:52 | INFO     | scheduler:analyze_sentiment:101 - Starting sentiment analysis...
+2026-02-04 10:04:52 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 186 articles
+2026-02-04 10:04:52 | INFO     | scheduler:analyze_sentiment:112 - Analyzed sentiment for 186 articles
+2026-02-04 10:04:52 | INFO     | scheduler:update_embeddings:130 - Starting embeddings update...
+2026-02-04 10:04:52 | INFO     | rag:process_unprocessed_articles:511 - No unprocessed articles found
+2026-02-04 10:04:52 | INFO     | scheduler:update_embeddings:135 - Indexed 0 new chunks
+2026-02-04 10:04:52 | INFO     | scheduler:cleanup_old_data:151 - Starting data cleanup...
+2026-02-04 10:04:52 | INFO     | scheduler:cleanup_old_data:156 - Cleanup complete. Deleted: 4 news, 0 insights
+2026-02-04 10:04:52 | INFO     | scheduler:run_full_update:210 - ==================================================
+2026-02-04 10:04:52 | INFO     | scheduler:run_full_update:211 - Full update cycle complete in 8.3 seconds
+2026-02-04 10:04:52 | INFO     | scheduler:run_full_update:212 - ==================================================
+2026-02-04 10:04:52 | INFO     | __main__:run_update:106 - 
+=== Update Complete ===
+2026-02-04 10:04:52 | INFO     | __main__:run_update:107 - Duration: 8.3 seconds
+2026-02-04 10:05:10 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:05:10 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:05:10 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:05:17 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:05:17 | INFO     | rag:load:395 - Loaded FAISS index (188 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:05:17 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:05:17 | INFO     | scheduler:__init__:49 - TaskScheduler initialized
+2026-02-04 10:05:17 | INFO     | scheduler:setup_schedule:239 - Scheduled tasks configured
+2026-02-04 10:05:17 | INFO     | scheduler:run_continuously:245 - Starting continuous scheduler...
+2026-02-04 10:05:17 | INFO     | scheduler:run_continuously:246 - Press Ctrl+C to stop
+2026-02-04 10:05:17 | INFO     | scheduler:run_full_update:172 - ==================================================
+2026-02-04 10:05:17 | INFO     | scheduler:run_full_update:173 - Starting full update cycle...
+2026-02-04 10:05:17 | INFO     | scheduler:run_full_update:174 - ==================================================
+2026-02-04 10:05:17 | INFO     | scheduler:update_market_data:58 - Starting market data update...
+2026-02-04 10:05:17 | INFO     | market_data:update_stock_data:169 - Data for TCS.NS is already up to date
+2026-02-04 10:05:17 | INFO     | market_data:update_stock_data:169 - Data for RELIANCE.NS is already up to date
+2026-02-04 10:05:17 | INFO     | market_data:update_stock_data:169 - Data for INFY.NS is already up to date
+2026-02-04 10:05:17 | INFO     | market_data:update_stock_data:169 - Data for HDFCBANK.NS is already up to date
+2026-02-04 10:05:17 | INFO     | market_data:update_stock_data:169 - Data for WIPRO.NS is already up to date
+2026-02-04 10:05:17 | INFO     | scheduler:update_market_data:64 - Market data update complete. Total rows: 0
+2026-02-04 10:05:17 | INFO     | scheduler:fetch_news:80 - Starting news fetch...
+2026-02-04 10:05:17 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_markets
+2026-02-04 10:05:17 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_markets
+2026-02-04 10:05:18 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_stocks
+2026-02-04 10:05:19 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_stocks
+2026-02-04 10:05:20 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: moneycontrol
+2026-02-04 10:05:21 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 4 articles from moneycontrol
+2026-02-04 10:05:22 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: business_standard
+2026-02-04 10:05:22 | WARNING  | news_scraper:fetch_rss_feed:112 - Feed parsing warning for business_standard: <unknown>:10:2: mismatched tag
+2026-02-04 10:05:22 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 0 articles from business_standard
+2026-02-04 10:05:23 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: livemint_markets
+2026-02-04 10:05:24 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 35 articles from livemint_markets
+2026-02-04 10:05:25 | INFO     | news_scraper:fetch_all_feeds:309 - Total articles fetched: 139
+2026-02-04 10:05:25 | INFO     | news_scraper:fetch_and_store_news:331 - Stored 4 new articles, 135 duplicates skipped
+2026-02-04 10:05:25 | INFO     | scheduler:fetch_news:85 - News fetch complete. New: 4, Duplicates: 135
+2026-02-04 10:05:25 | INFO     | scheduler:analyze_sentiment:101 - Starting sentiment analysis...
+2026-02-04 10:05:25 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 186 articles
+2026-02-04 10:05:25 | INFO     | scheduler:analyze_sentiment:112 - Analyzed sentiment for 186 articles
+2026-02-04 10:05:25 | INFO     | scheduler:update_embeddings:130 - Starting embeddings update...
+2026-02-04 10:05:25 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:05:25 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 189
+2026-02-04 10:05:25 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:05:25 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 190
+2026-02-04 10:05:25 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:05:25 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 191
+2026-02-04 10:05:25 | INFO     | rag:embed_texts:218 - Embedding 1 texts...
+2026-02-04 10:05:25 | INFO     | rag:add_embeddings:304 - Added 1 embeddings. Total: 192
+2026-02-04 10:05:25 | INFO     | rag:save:385 - Saved FAISS index (192 vectors) to C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:05:25 | INFO     | rag:process_articles:498 - Processed 4 articles, indexed 4 chunks
+2026-02-04 10:05:25 | INFO     | scheduler:update_embeddings:135 - Indexed 4 new chunks
+2026-02-04 10:05:25 | INFO     | scheduler:cleanup_old_data:151 - Starting data cleanup...
+2026-02-04 10:05:25 | INFO     | scheduler:cleanup_old_data:156 - Cleanup complete. Deleted: 4 news, 0 insights
+2026-02-04 10:05:25 | INFO     | scheduler:run_full_update:210 - ==================================================
+2026-02-04 10:05:25 | INFO     | scheduler:run_full_update:211 - Full update cycle complete in 8.5 seconds
+2026-02-04 10:05:25 | INFO     | scheduler:run_full_update:212 - ==================================================
+2026-02-04 10:08:45 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:08:45 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:08:45 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:08:54 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:08:54 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:08:54 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:08:54 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:08:54 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:08:54 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:09:01 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:09:01 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:09:01 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:09:01 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 10:09:04 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:09:05 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:10:57 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:10:57 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:10:57 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:11:04 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:11:04 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:11:04 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:11:04 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:11:04 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:11:04 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:11:10 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:11:10 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:11:10 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:11:10 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 10:11:12 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:11:12 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:11:12 | INFO     | insights:generate_insights:419 - Generated 2 insights for TCS.NS
+2026-02-04 10:11:12 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:59:21 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:59:21 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:59:21 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:59:29 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:59:29 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:59:29 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:59:29 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 10:59:29 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 10:59:29 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 10:59:35 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 10:59:35 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 10:59:35 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 10:59:35 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 10:59:39 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 10:59:40 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:00:46 | INFO     | scheduler:update_market_data:58 - Starting market data update...
+2026-02-04 11:00:46 | INFO     | market_data:update_stock_data:169 - Data for TCS.NS is already up to date
+2026-02-04 11:00:46 | INFO     | market_data:update_stock_data:169 - Data for RELIANCE.NS is already up to date
+2026-02-04 11:00:46 | INFO     | market_data:update_stock_data:169 - Data for INFY.NS is already up to date
+2026-02-04 11:00:46 | INFO     | market_data:update_stock_data:169 - Data for HDFCBANK.NS is already up to date
+2026-02-04 11:00:46 | INFO     | market_data:update_stock_data:169 - Data for WIPRO.NS is already up to date
+2026-02-04 11:00:46 | INFO     | scheduler:update_market_data:64 - Market data update complete. Total rows: 0
+2026-02-04 11:06:11 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:06:11 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:06:11 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:06:18 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:06:18 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:06:18 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:06:18 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:06:18 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:06:18 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:06:23 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:06:23 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:06:23 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:06:23 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 11:06:25 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:06:25 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:06:25 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:45:59 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:45:59 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:45:59 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:46:05 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:46:05 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:46:05 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:46:05 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:46:05 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:46:05 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:46:10 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:46:10 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:46:10 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:46:10 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 11:47:55 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:47:55 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:47:55 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:48:01 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:48:01 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:48:01 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:48:01 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 11:48:01 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 11:48:01 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 11:48:06 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 11:48:06 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 11:48:06 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 11:48:06 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 11:48:07 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:48:09 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 11:48:11 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:05:46 | INFO     | scheduler:fetch_news:80 - Starting news fetch...
+2026-02-04 12:05:46 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_markets
+2026-02-04 12:05:46 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_markets
+2026-02-04 12:05:47 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: economic_times_stocks
+2026-02-04 12:05:48 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 50 articles from economic_times_stocks
+2026-02-04 12:05:49 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: moneycontrol
+2026-02-04 12:05:49 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 4 articles from moneycontrol
+2026-02-04 12:05:50 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: business_standard
+2026-02-04 12:05:51 | WARNING  | news_scraper:fetch_rss_feed:112 - Feed parsing warning for business_standard: <unknown>:10:2: mismatched tag
+2026-02-04 12:05:51 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 0 articles from business_standard
+2026-02-04 12:05:52 | INFO     | news_scraper:fetch_rss_feed:107 - Fetching RSS feed: livemint_markets
+2026-02-04 12:05:52 | INFO     | news_scraper:fetch_rss_feed:119 - Fetched 35 articles from livemint_markets
+2026-02-04 12:05:53 | INFO     | news_scraper:fetch_all_feeds:309 - Total articles fetched: 139
+2026-02-04 12:05:53 | INFO     | news_scraper:fetch_and_store_news:331 - Stored 19 new articles, 120 duplicates skipped
+2026-02-04 12:05:53 | INFO     | scheduler:fetch_news:85 - News fetch complete. New: 19, Duplicates: 120
+2026-02-04 12:10:37 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 12:10:37 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 12:10:37 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 12:10:43 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 12:10:43 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 12:10:43 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 12:10:43 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 12:10:43 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 12:10:43 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 12:10:49 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 12:10:49 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 12:10:49 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 12:10:49 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 12:10:50 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:10:53 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:10:55 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:13:31 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 12:13:31 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 12:13:31 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 12:13:37 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 12:13:37 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 12:13:37 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 12:13:37 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 12:13:37 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 12:13:37 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 12:13:43 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 12:13:43 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 12:13:43 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 12:13:43 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 12:13:44 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:13:47 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 12:13:48 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 13:00:53 | INFO     | scheduler:update_market_data:58 - Starting market data update...
+2026-02-04 13:00:54 | INFO     | market_data:update_stock_data:169 - Data for TCS.NS is already up to date
+2026-02-04 13:00:54 | INFO     | market_data:update_stock_data:169 - Data for RELIANCE.NS is already up to date
+2026-02-04 13:00:54 | INFO     | market_data:update_stock_data:169 - Data for INFY.NS is already up to date
+2026-02-04 13:00:54 | INFO     | market_data:update_stock_data:169 - Data for HDFCBANK.NS is already up to date
+2026-02-04 13:00:54 | INFO     | market_data:update_stock_data:169 - Data for WIPRO.NS is already up to date
+2026-02-04 13:00:54 | INFO     | scheduler:update_market_data:64 - Market data update complete. Total rows: 0
+2026-02-04 13:05:39 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 13:05:39 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 13:05:39 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 13:05:46 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 13:05:46 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 13:05:46 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 13:05:46 | INFO     | sentiment:__init__:165 - FinancialSentimentAnalyzer initialized
+2026-02-04 13:05:46 | INFO     | rag:__init__:179 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-04 13:05:46 | INFO     | rag:model:185 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-04 13:05:52 | INFO     | rag:model:188 - Model loaded. Embedding dimension: 384
+2026-02-04 13:05:52 | INFO     | rag:load:395 - Loaded FAISS index (192 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-04 13:05:52 | INFO     | rag:__init__:435 - NewsRAG system initialized
+2026-02-04 13:05:52 | INFO     | insights:__init__:72 - InsightGenerator initialized
+2026-02-04 13:05:54 | INFO     | scheduler:analyze_sentiment:101 - Starting sentiment analysis...
+2026-02-04 13:05:54 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 218 articles
+2026-02-04 13:05:54 | INFO     | scheduler:analyze_sentiment:112 - Analyzed sentiment for 218 articles
+2026-02-04 13:05:57 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 13:06:01 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 13:06:02 | INFO     | sentiment:analyze_batch:355 - Analyzed sentiment for 3 articles
+2026-02-04 13:22:53 | INFO     | scheduler:run_continuously:257 - Scheduler stopped by user

@@ -1,0 +1,50 @@
+2026-02-03 21:37:32 | INFO     | utils:_init_database:149 - Database initialized successfully
+2026-02-03 21:37:32 | INFO     | market_data:__init__:35 - MarketDataFetcher initialized with 5 stocks
+2026-02-03 21:37:32 | INFO     | news_scraper:__init__:58 - NewsScraper initialized with 5 RSS feeds
+2026-02-03 21:37:32 | INFO     | sentiment:__init__:150 - FinancialSentimentAnalyzer initialized
+2026-02-03 21:37:32 | INFO     | rag:__init__:155 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-03 21:37:32 | INFO     | rag:model:161 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-03 21:37:38 | INFO     | rag:model:164 - Model loaded. Embedding dimension: 384
+2026-02-03 21:37:38 | INFO     | rag:load:368 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-03 21:37:38 | INFO     | rag:__init__:408 - NewsRAG system initialized
+2026-02-03 21:37:38 | INFO     | market_data:__init__:35 - MarketDataFetcher initialized with 5 stocks
+2026-02-03 21:37:38 | INFO     | news_scraper:__init__:58 - NewsScraper initialized with 5 RSS feeds
+2026-02-03 21:37:38 | INFO     | sentiment:__init__:150 - FinancialSentimentAnalyzer initialized
+2026-02-03 21:37:38 | INFO     | rag:__init__:155 - EmbeddingManager initialized with model: all-MiniLM-L6-v2
+2026-02-03 21:37:38 | INFO     | rag:model:161 - Loading embedding model: all-MiniLM-L6-v2
+2026-02-03 21:37:44 | INFO     | rag:model:164 - Model loaded. Embedding dimension: 384
+2026-02-03 21:37:44 | INFO     | rag:load:368 - Loaded FAISS index (109 vectors) from C:\SOURAV\stock\data\embeddings\faiss_index.bin
+2026-02-03 21:37:44 | INFO     | rag:__init__:408 - NewsRAG system initialized
+2026-02-03 21:37:44 | INFO     | insights:__init__:71 - InsightGenerator initialized
+2026-02-03 21:37:46 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:37:46 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:37:46 | INFO     | insights:generate_insights:414 - Generated 1 insights for TCS.NS
+2026-02-03 21:37:46 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:37:56 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:37:56 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:37:56 | INFO     | insights:generate_insights:414 - Generated 1 insights for TCS.NS
+2026-02-03 21:37:56 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:39:07 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:39:07 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:39:07 | INFO     | insights:generate_insights:414 - Generated 1 insights for TCS.NS
+2026-02-03 21:39:07 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:44:17 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:44:17 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:44:17 | INFO     | insights:generate_insights:414 - Generated 1 insights for TCS.NS
+2026-02-03 21:44:17 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 2 articles
+2026-02-03 21:45:31 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:45:31 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:45:31 | INFO     | insights:generate_insights:414 - Generated 1 insights for INFY.NS
+2026-02-03 21:45:32 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:09 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:09 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:09 | INFO     | insights:generate_insights:414 - Generated 1 insights for INFY.NS
+2026-02-03 21:47:09 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:39 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:39 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:39 | INFO     | insights:generate_insights:414 - Generated 1 insights for INFY.NS
+2026-02-03 21:47:39 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:42 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:42 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
+2026-02-03 21:47:42 | INFO     | insights:generate_insights:414 - Generated 1 insights for INFY.NS
+2026-02-03 21:47:42 | INFO     | sentiment:analyze_batch:340 - Analyzed sentiment for 1 articles
